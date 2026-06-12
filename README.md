@@ -1,24 +1,35 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+# Simple CRM Web Application (Ruby on Rails)
 
-Things you may want to cover:
+This project is a full-stack web application built using Ruby on Rails. It provides a simple Customer Relationship Management (CRM) system that allows users to manage customer data through a web interface.
 
-* Ruby version
+## Features
+- Create, update, and delete customer records
+- Admin panel using ActiveAdmin
+- Database integration for persistent data storage
+- User-friendly interface for managing customer information
 
-* System dependencies
+## Tech Stack
+- Ruby on Rails
+- SQLite / PostgreSQL (depending on your setup)
+- ActiveAdmin
+- HTML, CSS
 
-* Configuration
+## My Contribution
+- Developed the application using Ruby on Rails following MVC architecture
+- Implemented backend logic and database structure for managing customer data
+- Integrated ActiveAdmin for administrative functionalities
+- Debugged and resolved issues related to routing, database operations, and application logic
 
-* Database creation
+## What I Learned
+- Full-stack development using MVC pattern
+- Database design and CRUD operations
+- Backend debugging and system troubleshooting
+- Structuring scalable Rails applications
 
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+## How to Run
+1. Clone the repository
+2. Run `bundle install`
+3. Run `rails db:migrate`
+4. Start server with `rails server`
